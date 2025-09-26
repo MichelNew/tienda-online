@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "nombre": "iPhone 15 Pro",
+    "precio": 25000,
+    "categoria": "Telefonía",
+    "imagen": "https://i5.walmartimages.com.mx/mg/gm/3pp/asr/f6669c05-75b7-4604-8170-d9ec9a6b8944.d4dbac4590f62cfd1800dd467cc42c17.jpeg"
+  },
+  {
+    "id": 2,
+    "nombre": "Samsung Galaxy S24 Ultra",
+    "precio": 18000,
+    "categoria": "Telefonía",
+    "imagen": "https://cdn.movertix.com/media/catalog/product/s/a/samsung-galaxy-s24-ultra-5g-titanium-grey-256gb-and-12gb-ram-sm-s928b.jpg"
+  },
+  {
+    "id": 3,
+    "nombre": "PlayStation 5",
+    "precio": 13599,
+    "categoria": "Videojuegos",
+    "imagen": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6523/6523167_bd.jpg"
+  },
+  {
+    "id": 4,
+    "nombre": "Xbox Series X",
+    "precio": 13000,
+    "categoria": "Videojuegos",
+    "imagen": "https://tse3.mm.bing.net/th/id/OIP.ibsIRZT8t_ODP60nQrXrFQHaJJ?rs=1&pid=ImgDetMain&o=7&rm=3"
+  },
+  {
+    "id": 5,
+    "nombre": "Labial MAC",
+    "precio": 500,
+    "categoria": "Belleza",
+    "imagen": "https://tse1.mm.bing.net/th/id/OIP.v2PyqNcOvWd881FHKML4AgHaHa?rs=1&pid=ImgDetMain&o=7&rm=3"
+  },
+  {
+    "id": 6,
+    "nombre": "Perfume Dior",
+    "precio": 1500,
+    "categoria": "Belleza",
+    "imagen": "https://th.bing.com/th/id/R.97f440ac7d937bf3ac43ba1f2e0b27d8?rik=2xc0r2bsB84JGA&pid=ImgRaw&r=0"
+  },
+  {
+    "id": 1758860406319,
+    "nombre": "Bolso Zara",
+    "precio": 699,
+    "imagen": "https://i.pinimg.com/originals/8d/64/34/8d64346cb3ab527a992ab661aa4caa04.jpg",
+    "categoria": "Mujer"
+  },
+  {
+    "id": 1758860525628,
+    "nombre": "Reloj Benson Mujer",
+    "precio": 15000,
+    "imagen": "https://www.estarguapas.com/pics/2020/08/mas-de-25-marcas-de-relojes-para-mujeres-que-son-todo-acerca-de-la-asequibilidad-y-el-estilo-1.jpg",
+    "categoria": "Mujer"
+  },
+  {
+    "id": 1758860729401,
+    "nombre": "Camiseta Red Bull",
+    "precio": 599,
+    "imagen": "https://tse3.mm.bing.net/th/id/OIP.zkAa_MoZgZfF5VbFbQpaiwHaH_?rs=1&pid=ImgDetMain&o=7&rm=3",
+    "categoria": "Hombre"
+  },
+  {
+    "id": 1758860785596,
+    "nombre": "Pantalón H&M",
+    "precio": 450,
+    "imagen": "https://tse4.mm.bing.net/th/id/OIP.6m-GiYQDOoSSa8flcrtO1AHaHa?rs=1&pid=ImgDetMain&o=7&rm=3",
+    "categoria": "Hombre"
+  },
+  {
+    "id": 1758861002650,
+    "nombre": "Zapatos Hombre",
+    "precio": 399,
+    "imagen": "https://www.pappomania.com/Images/products/1050x1050/D190172-1/D190172-1_1_grd.jpg",
+    "categoria": "Zapatería"
+  },
+  {
+    "id": 1758861120323,
+    "nombre": "Tennis Mujer",
+    "precio": 299,
+    "imagen": "https://cdn1.coppel.com/images/catalog/pr/8423152-1.jpg",
+    "categoria": "Zapatería"
+  },
+  {
+    "id": 1758861335976,
+    "nombre": "Moto Yamaha r15",
+    "precio": 68000,
+    "imagen": "https://www.galgo.com/wp-content/uploads/2023/06/yamaha-r15-2.jpg",
+    "categoria": "Motos y Movilidad"
+  },
+  {
+    "nombre": "Moto Vento Axus 170",
+    "precio": 18000,
+    "imagen": "https://www.vento.com/wp-content/uploads/vento-cajuela-axus-170-01.jpg",
+    "categoria": "Motos y Movilidad",
+    "id": 1758861859527
+  },
+  {
+    "nombre": "Raqueta Head",
+    "precio": 500,
+    "imagen": "https://tse3.mm.bing.net/th/id/OIP.8UGh63YbGm-XiwDO13wO2QHaIY?rs=1&pid=ImgDetMain&o=7&rm=3",
+    "categoria": "Deportes",
+    "id": 1758862367986
+  }
+]
